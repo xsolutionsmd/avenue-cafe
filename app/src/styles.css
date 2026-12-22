@@ -1,5 +1,5 @@
-﻿@font-face{font-family:'EB Garamond';src:url('/fonts/eb-garamond-regular.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}
-@font-face{font-family:'EB Garamond';src:url('/fonts/eb-garamond-italic.ttf') format('truetype');font-style:italic;font-weight:400;font-display:swap}
+﻿@font-face{font-family:'EB Garamond';src:url('/src/fonts/eb-garamond-regular.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:'EB Garamond';src:url('/src/fonts/eb-garamond-italic.woff2') format('woff2');font-style:italic;font-weight:400;font-display:swap}
 :root{font-family:'EB Garamond',Georgia,serif;color:#191815;background:#faf7f2;font-size:16px;font-synthesis:none;--paper:#faf7f2;--ink:#191815;--muted:#625e56;--rule:#d8d1c6;scroll-behavior:smooth}
 *{box-sizing:border-box}body{margin:0;font-size:1.5rem;line-height:1.28;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.2em}a,button,summary{-webkit-tap-highlight-color:transparent}a:hover{text-decoration:underline;text-underline-offset:.2em}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--ink);outline-offset:5px}button{font:inherit;color:inherit}svg{fill:none;stroke:currentColor;stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round}
