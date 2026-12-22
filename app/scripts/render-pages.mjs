@@ -30,7 +30,7 @@ function shell(page, title, description, content) {
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://avenuecafe.xsolutionsmd.com${page}">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="preload" href="/fonts/eb-garamond-regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="/src/fonts/eb-garamond-regular.woff2" as="font" type="font/woff2" crossorigin>
   <title>${title}</title>
 </head><body class="${page === '/menu/' ? 'menu-page' : page === '/' ? 'home-page' : 'visit-page'}">
   <a class="skip-link" href="#main">Skip to content</a>

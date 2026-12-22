@@ -57,3 +57,7 @@ change does not alter the accepted design or content. Derek's separately reviewe
 two-photo menu remains branch-only; preserve main/Abdul's text-only menus.
 
 No user-input blocker. Hours/prices conflict or are unreadable; no invented schedule/prices. Exact floor/suite and accessible entrance remain unconfirmed. Supported address/entrance photos and call/directions actions cover those gaps. No verified owner-controlled ordering service. Assets/provenance authorized by Derek's standing confirmation.
+
+## December 22, 2026 font delivery
+
+Vite now fingerprints WOFF2 files in `app/src/fonts` and the preload URLs. Licenses remain in `app/public/fonts`. Latin, accented text, punctuation and all characters used on the pages were retained. Source Code Pro, where used, retains its full character set. Every built page matched the prior first viewport at 390 and 1440 CSS pixels in Chromium once fonts and images settled.
